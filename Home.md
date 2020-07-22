@@ -1,1 +1,1 @@
-- [Releasing new versions]()
+- [Releasing new versions](https://github.com/input-output-hk/cardano-launcher/wiki/Releasing-New-Versions)
